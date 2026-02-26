@@ -1,4 +1,6 @@
 package ru.yandex.praktikum.models;
 
-public class OrderColor {
+public enum OrderColor {
+    BLACK,
+    GREY
 }
